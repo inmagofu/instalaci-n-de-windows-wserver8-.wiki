@@ -2,7 +2,7 @@
 ![](http://grabilla.com/0511d-1a0c55ec-4120-47c8-bb72-0da924f02f49.png)
 ![](http://grabilla.com/0511d-0ce98ef4-a6c9-4756-a6be-9f3393d8bfb0.html)
 
-Tenemos que cambiar la IP y poner 192.168.1.229
+Tenemos que cambiar la IP y poner 192.168.1.229(229 es el numero que hemos asignado a mi equipo)
 
 la mascara 255.255.255.255
 
